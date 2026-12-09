@@ -775,5 +775,47 @@
     "category": "hunar-beauty/skin-care",
     "path": "/images/hunar-beauty/skin-care/acne-pimple-face-wash.jpg",
     "bytes": 532152
+  },
+  {
+    "id": 112,
+    "originalName": "stretch-mark-cream.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/stretch-mark-cream.jpg",
+    "bytes": 383889
+  },
+  {
+    "id": 113,
+    "originalName": "neem-face-wash.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/neem-face-wash.jpg",
+    "bytes": 45161
+  },
+  {
+    "id": 114,
+    "originalName": "hair-removal-cream.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/hair-removal-cream.jpg",
+    "bytes": 90554
+  },
+  {
+    "id": 115,
+    "originalName": "rose-water.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/rose-water.jpg",
+    "bytes": 107691
+  },
+  {
+    "id": 116,
+    "originalName": "aloe-vera-gel.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/aloe-vera-gel.jpg",
+    "bytes": 345061
+  },
+  {
+    "id": 117,
+    "originalName": "air-freshener-collection.jpg",
+    "category": "hunar-beauty/home-care",
+    "path": "/images/hunar-beauty/home-care/air-freshener-collection.jpg",
+    "bytes": 75232
   }
 ]
