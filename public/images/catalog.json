@@ -817,5 +817,19 @@
     "category": "hunar-beauty/home-care",
     "path": "/images/hunar-beauty/home-care/air-freshener-collection.jpg",
     "bytes": 75232
+  },
+  {
+    "id": 118,
+    "originalName": "air-freshener-combo.jpg",
+    "category": "hunar-beauty/home-care",
+    "path": "/images/hunar-beauty/home-care/air-freshener-combo.jpg",
+    "bytes": 105279
+  },
+  {
+    "id": 119,
+    "originalName": "mogra-air-freshener.jpg",
+    "category": "hunar-beauty/home-care",
+    "path": "/images/hunar-beauty/home-care/mogra-air-freshener.jpg",
+    "bytes": 372018
   }
 ]
