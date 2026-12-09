@@ -747,5 +747,33 @@
     "category": "hunar-beauty/skin-care",
     "path": "/images/hunar-beauty/skin-care/kesar-goti-soap.jpg",
     "bytes": 512264
+  },
+  {
+    "id": 108,
+    "originalName": "kesar-goti-detan-soap.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/kesar-goti-detan-soap.jpg",
+    "bytes": 85146
+  },
+  {
+    "id": 109,
+    "originalName": "kesar-goti-detan-face-wash.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/kesar-goti-detan-face-wash.jpg",
+    "bytes": 83978
+  },
+  {
+    "id": 110,
+    "originalName": "acne-pimple-cream.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/acne-pimple-cream.jpg",
+    "bytes": 47705
+  },
+  {
+    "id": 111,
+    "originalName": "acne-pimple-face-wash.jpg",
+    "category": "hunar-beauty/skin-care",
+    "path": "/images/hunar-beauty/skin-care/acne-pimple-face-wash.jpg",
+    "bytes": 532152
   }
 ]
