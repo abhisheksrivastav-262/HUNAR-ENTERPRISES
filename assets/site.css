@@ -41,3 +41,10 @@ body.modal-open{overflow:hidden}.enquiry-modal[hidden]{display:none!important}.e
 .product-details-body{margin-top:10px;display:grid;gap:8px;line-height:1.55}
 .product-details-body h4{margin:6px 0 2px;font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--gold)}
 .product-details-body ul,.product-details-body ol{margin:0;padding-left:16px;display:grid;gap:5px}
+.nav-dropdown{position:relative;display:flex;align-items:center}
+.nav-submenu{display:none;position:absolute;top:100%;left:0;min-width:210px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);padding:8px 0;flex-direction:column;z-index:30}
+.nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu{display:flex}
+.nav-submenu a{padding:10px 18px;border-bottom:0}
+.nav-submenu a:hover{background:#f4ecde}
+.nav-submenu a.active:after{display:none}
+@media(max-width:700px){.nav-dropdown{display:block}.nav-dropdown>a{display:block}.nav-submenu{display:flex;position:static;min-width:0;background:transparent;border:0;border-left:1px solid var(--gold-light);box-shadow:none;padding:0 0 0 15px;margin:6px 0}.nav-submenu a{padding:10px 0;border-bottom:1px solid var(--line)}.nav-submenu a:hover{background:transparent}}
