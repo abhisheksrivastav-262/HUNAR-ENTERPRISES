@@ -48,3 +48,6 @@ body.modal-open{overflow:hidden}.enquiry-modal[hidden]{display:none!important}.e
 .nav-submenu a:hover{background:#f4ecde}
 .nav-submenu a.active:after{display:none}
 @media(max-width:700px){.nav-dropdown{display:block}.nav-dropdown>a{display:block}.nav-submenu{display:flex;position:static;min-width:0;background:transparent;border:0;border-left:1px solid var(--gold-light);box-shadow:none;padding:0 0 0 15px;margin:6px 0}.nav-submenu a{padding:10px 0;border-bottom:1px solid var(--line)}.nav-submenu a:hover{background:transparent}}
+.product-img{position:relative}
+.night-winner-logo-badge{position:absolute;top:12px;left:12px;width:clamp(72px,24%,112px);height:clamp(72px,24%,112px);object-fit:cover;object-position:center 72%;border:2px solid #e0bd36;border-radius:8px;box-shadow:0 4px 14px #0003;background:#064a13}
+.product-img img.night-winner-logo-badge{width:clamp(72px,24%,112px);height:clamp(72px,24%,112px);object-fit:cover;object-position:center 72%;mix-blend-mode:normal}
